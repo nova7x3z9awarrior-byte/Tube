@@ -14,3 +14,9 @@
 
 ## Media3
 -dontwarn androidx.media3.**
+
+# Rhino's optional JSR-223 / JavaBeans integration targets a full JDK.
+# Android does not provide these APIs; the extractor uses Rhino's Android-compatible core.
+-dontwarn java.beans.**
+-dontwarn javax.script.**
+-dontwarn jdk.dynalink.**
